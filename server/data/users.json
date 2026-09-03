@@ -1,0 +1,13 @@
+[
+  {
+    "id": "id_8ravuo4l5",
+    "fullName": "Stellar Administrator",
+    "email": "admin@stellar.ai",
+    "password": "$2b$10$cviEodJqudPcCgYg/9WZ.uKcA6gScV5N8rGX.Ds5..fZY7xrzPg5m",
+    "role": "admin",
+    "company": "Stellar AI Corp",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80",
+    "phone": "+1 (555) 0199",
+    "createdAt": "2026-09-03T12:47:42.209Z"
+  }
+]
